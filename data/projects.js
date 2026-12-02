@@ -38,5 +38,13 @@ export const projects = [
         tech: ["Vite", "JavaScript", "HTML5", "CSS3"],
         github: "https://github.com/antoniomontielt/Proyecto-3",
         link: "https://fakeinterest.vercel.app/"
+    },
+    {
+        title: "NeonTrivial",
+        description: "Juego de preguntas con conexión a API de The Trivia API. Manejo de Local Storage y Session Storage",
+        image: "/icons/neontrivial.webp",
+        tech: ["Vite", "JavaScript", "HTML5", "CSS3"],
+        github: "https://github.com/antoniomontielt/Proyecto-5",
+        link: "https://neon-trivial.vercel.app/"
     }
 ];
